@@ -1,0 +1,26 @@
+{
+  "name": "task-management-app",
+  "version": "1.0.0",
+  "description": "This app will create, view, update and delete task using file",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node index.js",
+    "dev": "nodemon -e js,ejs,json index.js",
+    "tailwind:css": "postcss public/stylesheets/tailwind.css -o public/stylesheets/styles.css",
+    "tailwind:watch": "postcss public/stylesheets/tailwind.css -o public/stylesheets/styles.css --watch"
+  },
+  "author": "Hemanta Dutta",
+  "license": "ISC",
+  "dependencies": {
+    "@tailwindcss/postcss": "^4.1.16",
+    "ejs": "^3.1.10",
+    "express": "^5.1.0",
+    "postcss-cli": "^11.0.1"
+  },
+  "devDependencies": {
+    "autoprefixer": "^10.4.21",
+    "postcss": "^8.5.6",
+    "tailwindcss": "^4.1.16"
+  }
+}
